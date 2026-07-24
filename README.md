@@ -82,7 +82,7 @@ and warm Polynesian hospitality.
 
 © 2026 Maumasi Hut
 
-</footer>
+
 
 <script src="script.js"></script>
 
