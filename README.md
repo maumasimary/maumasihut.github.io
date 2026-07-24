@@ -1,8 +1,4 @@
-maumasi-hut/
-│── index.html
-│── style.css
-│── script.js
-└── Maumasihut.png
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
